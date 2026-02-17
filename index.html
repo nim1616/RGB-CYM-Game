@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RGB & CMY Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HOME -->
+<div id="home" class="home-container">
+    <h1 class="main-title">
+        Hey there! 👋<br>
+        Ready to practice the <span class="highlight">RGB & CMY</span>?
+    </h1>
+
+    <div class="button-container">
+        <button onclick="showSection('rgb')">Learn RGB</button>
+        <button onclick="showSection('cmy')">Learn CMY</button>
+        <button onclick="showSection('unwanted')">Learn Unwanted Colour</button>
+        <button onclick="showSection('single')">Learn From Single Colour</button>
+        <button onclick="showSection('both')">RGB & CMY</button>
+    </div>
+</div>
+
+<!-- RGB -->
+<div id="rgb" class="section">
+    <h2>Learn RGB</h2>
+    <div id="rgbQuestions"></div>
+    <div class="button-group">
+        <button onclick="checkRGB()">Check</button>
+        <button id="rgbNextBtn" onclick="nextRGB()" disabled>Next</button>
+        <button onclick="goHome()">Home</button>
+    </div>
+</div>
+
+<!-- CMY -->
+<div id="cmy" class="section">
+    <h2>Learn CMY</h2>
+    <div id="cmyQuestions"></div>
+    <div class="button-group">
+        <button onclick="checkCMY()">Check</button>
+        <button id="cmyNextBtn" onclick="nextCMY()" disabled>Next</button>
+        <button onclick="goHome()">Home</button>
+    </div>
+</div>
+
+<!-- UNWANTED -->
+<div id="unwanted" class="section">
+    <h2>Unwanted Colour</h2>
+    <div class="button-group">
+        <button onclick="startUnwanted('rgb')">RGB</button>
+        <button onclick="startUnwanted('cmy')">CMY</button>
+    </div>
+
+    <div id="unwantedQuestion"></div>
+
+    <div class="button-group">
+        <button onclick="checkUnwanted()">Check</button>
+        <button id="unwantedNextBtn" onclick="nextUnwanted()" disabled>Next</button>
+        <button onclick="goHome()">Home</button>
+    </div>
+</div>
+
+<!-- SINGLE -->
+<div id="single" class="section">
+    <h2>Single Colour Mode</h2>
+    <div class="button-group">
+        <button onclick="startSingle('rgb')">RGB</button>
+        <button onclick="startSingle('cmy')">CMY</button>
+    </div>
+
+    <div id="singleQuestion"></div>
+
+    <div class="button-group">
+        <button onclick="checkSingle()">Check</button>
+        <button id="singleNextBtn" onclick="nextSingle()" disabled>Next</button>
+        <button onclick="goHome()">Home</button>
+    </div>
+</div>
+
+<!-- MIXED -->
+<div id="both" class="section">
+    <h2>RGB & CMY Mixed Mode</h2>
+    <div id="bothQuestions"></div>
+    <div class="button-group">
+        <button onclick="checkBoth()">Check</button>
+        <button id="bothNextBtn" onclick="nextBoth()" disabled>Next</button>
+        <button onclick="goHome()">Home</button>
+    </div>
+</div>
+
+<footer>
+    © 2026 Site by <strong>Nimalan M</strong>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
